@@ -1,0 +1,46 @@
+name: Report a bug
+description: Tell us how to reproduce a problem in Matrix Plus.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use fictional examples only. Do not include report files, business data, personal information, tenant details, credentials, or private links. Check screenshots and error messages for sensitive information.
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did the problem occur?
+      options:
+        - Power BI Desktop
+        - Power BI service
+        - Both Desktop and the service
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions, if known
+      description: Include the Matrix Plus version and your Power BI Desktop or browser version.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use fictional field names and mention any settings you changed.
+      placeholder: |
+        1. Put Region in Rows, Year and Quarter in Columns, and Sales in Values.
+        2. Turn on column group dividers.
+        3. Set Year to Double and Quarter to Dotted.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true

@@ -1,0 +1,7 @@
+Region,Brand,Spec,PeriodKey,CustomerID,ActualAmount,TargetAmount
+North,Echo,S,202512,C01,70,60
+North,Echo,S,202512,C02,50,40
+North,Echo,,202601,C01,0,0
+South,Echo,M,202601,C01,60,150
+South,Echo,S,202512,C03,20,50
+South,Orbit,Extra long size label for narrow viewport,202601,C03,0,0

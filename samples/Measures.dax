@@ -1,0 +1,8 @@
+// Power BI Desktop > Modeling > New measure. Enter each definition separately.
+Actual = SUM('Sales'[ActualAmount])
+
+Target = SUM('Sales'[TargetAmount])
+
+Completion = DIVIDE([Actual], [Target])
+
+Customers = DISTINCTCOUNT('Sales'[CustomerID])

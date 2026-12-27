@@ -1,0 +1,9 @@
+Quarter,Section,Section order,Line item,Line order,Actual amount,Prior amount,Plan amount
+Q1 2026,Revenue,1,Subscriptions,1,3600,3200,3600
+Q1 2026,Revenue,1,Services,2,1800,1500,2000
+Q1 2026,Expenses,2,Payroll,3,-1600,-1500,-1600
+Q1 2026,Expenses,2,Facilities,4,-1100,-900,-1000
+Q2 2026,Revenue,1,Subscriptions,1,4000,3600,3800
+Q2 2026,Revenue,1,Services,2,2000,1800,2200
+Q2 2026,Expenses,2,Payroll,3,-1800,-1600,-2000
+Q2 2026,Expenses,2,Facilities,4,-1200,-1100,-1100

@@ -1,0 +1,12 @@
+// Create each measure separately. Use one sample per report.
+// Orders.csv, table Orders
+Order amount = SUM ( Orders[Current amount] )
+Prior year = SUM ( Orders[Prior amount] )
+Variance = [Order amount] - [Prior year]
+YoY % = DIVIDE ( [Variance], ABS ( [Prior year] ) )
+
+// Statement.csv, table Statement, amounts in USD thousands
+Actual = SUM ( 'Statement'[Actual amount] )
+Prior year = SUM ( 'Statement'[Prior amount] )
+Plan = SUM ( 'Statement'[Plan amount] )
+vs. plan % = DIVIDE ( [Actual] - [Plan], ABS ( [Plan] ) )

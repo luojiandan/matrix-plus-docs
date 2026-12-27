@@ -1,0 +1,25 @@
+name: Request a feature
+description: Suggest a change to help you build or read a Matrix Plus report.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request will be public.** Use fictional examples only. Do not include report files, business data, personal information, tenant details, credentials, or private links.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and where you get stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a good result look like?
+      description: A short example with fictional rows, columns, and values helps us understand the change.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle this today?

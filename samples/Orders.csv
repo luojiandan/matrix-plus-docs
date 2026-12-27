@@ -1,0 +1,13 @@
+Product group,Year,Region,Region order,Province,Current amount,Prior amount
+Product group A,2014,Northeast,1,Heilongjiang,12000,10000
+Product group A,2014,Northeast,1,Jilin,8000,10000
+Product group A,2014,Northeast,1,Liaoning,16000,10000
+Product group A,2014,North,2,Hebei,10000,8000
+Product group A,2014,North,2,Shanxi,8000,10000
+Product group A,2014,North,2,Tianjin,6000,2000
+Product group A,2015,Northeast,1,Heilongjiang,9000,12000
+Product group A,2015,Northeast,1,Jilin,9600,8000
+Product group A,2015,Northeast,1,Liaoning,17400,16000
+Product group A,2015,North,2,Hebei,12000,10000
+Product group A,2015,North,2,Shanxi,6000,8000
+Product group A,2015,North,2,Tianjin,9000,6000

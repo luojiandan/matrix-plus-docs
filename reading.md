@@ -10,15 +10,15 @@ In a browser, the funnel in the **Power BI visual toolbar** shows filters affect
 
 ## Choose members
 
-1. Open the funnel beside **Region**. Type `North`. Search narrows the list of loaded choices across pages.
-2. To keep **North** alone, clear the matching checkboxes and check **North**. **Select only matches** would include both **North** and **Northeast**. To select a single match easily, search for `Northeast` and use **Select only matches**.
-3. Choose **Apply** or press Ctrl+Enter. Press Esc to close without applying.
+1. In the [orders example](examples.md#orders-by-year), open the funnel beside **Region**. Type `North`. Both **North** and **Northeast** match.
+2. Choose **Select only matches**, then uncheck **Northeast** to keep **North** alone.
+3. Choose **Apply** or press Ctrl+Enter. You should see **Hebei**, **Shanxi** and **Tianjin**. To close the menu without applying changes, press Esc.
 
 A member filter goes through Power BI and may be saved with the report. If the heading shows both a funnel and `#`, the funnel selects members and `#` filters the numeric values under that heading.
 
 ## Compare two years
 
-Try the [orders example](examples.md#orders-by-year). Find provinces where growth turned negative.
+In the [orders example](examples.md#orders-by-year), find provinces where growth turned negative. If you tried the previous exercise, select **Clear header filters** above the table first. Start with all six provinces visible.
 
 1. Under **2014**, open the funnel next to **YoY %**. Choose **Greater than**, enter `0` and select **Apply**.
 2. Under **2015**, open the funnel next to **YoY %**. Choose **Less than**, enter `0` and select **Apply**.

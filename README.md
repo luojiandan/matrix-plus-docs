@@ -1,12 +1,34 @@
 # Matrix Plus for Power BI
 
-[Read a report](reading.md) · [Build a matrix](GUIDE.md) · [Format values](formatting.md) · [Sample files](examples.md) · [Troubleshooting](troubleshooting.md)
+**[Format pane reference](GUIDE.md#format-pane-reference)** · [Quick start](#try-a-first-view) · [Read a report](reading.md) · [Sample files](examples.md) · [Troubleshooting](troubleshooting.md)
 
-Matrix Plus puts comparisons next to the numbers they explain. In the product table below, find **Aspen Lite**. Revenue was $253,300, growth fell 1.3%, and the red flag marks a return rate above 5%.
+Use Matrix Plus to compare values, spot exceptions and explore groups of rows. In the sample below, **Aspen Lite** earned $253,300. Its lollipop points left because revenue fell 1.3%. The red flag marks a return rate above 5%.
 
 ![Eight products with revenue, year-over-year growth, return flags and five-star customer ratings](images/ratings.png)
 
 [Recreate this table with Ratings.csv](examples.md#product-ratings) · [Learn about the preview strip](troubleshooting.md#premium-preview)
+
+The screenshots show Matrix Plus running in a local test host with the [sample data](examples.md). Your Power BI theme and report settings may change how the table looks.
+
+## Find a setting
+
+Select Matrix Plus and open **Format visual → Visual**. Follow the cards in order or jump straight to a setting.
+
+| Format pane card | What you can change |
+|---|---|
+| [Layout](GUIDE.md#layout-and-scrolling) | Row hierarchy, header filters, row numbers, frozen columns and widths |
+| [Pagination](GUIDE.md#pagination) | Regular or Compact pager and where to change the page size |
+| [Column headers](GUIDE.md#column-headers) | Header text, measure names and dividers |
+| [Table body](GUIDE.md#table-body) | Gridlines, alternate row colors and blank values |
+| [Totals style](GUIDE.md#totals-style) | Group headers, subtotal rows and grand totals |
+| [Subtotals](GUIDE.md#subtotals) | Which levels show totals, where they appear and what to call them |
+| [Fields and measure groups](GUIDE.md#fields-and-measure-groups) | Field labels, measure groups, number formats and [conditional formatting](formatting.md) |
+
+## Try a first view
+
+1. With Matrix Plus available in Power BI Desktop, [download Ratings.csv](samples/Ratings.csv?raw=true) and import it with **Get data → Text/CSV**.
+2. Select Matrix Plus. Drag **Product** to **Rows** and **Revenue** to **Values**. Leave **Columns** empty.
+3. Set Revenue to **Sum**. Look for **Cascade Pro** with a revenue of **528,400**. [Add the other columns](examples.md#product-ratings) when you're ready.
 
 ## Where to start
 
@@ -20,12 +42,6 @@ Matrix Plus puts comparisons next to the numbers they explain. In the product ta
 | Separate years or quarters | [Header dividers](GUIDE.md#style-header-dividers) |
 | Add flags, stars, bars or a heat map | [Conditional formatting](formatting.md) |
 | Check subtotals or a percentage | [Verify a total](examples.md#sales-and-targets) |
-
-## Try a first view
-
-1. With Matrix Plus available in Power BI Desktop, [download Ratings.csv](samples/Ratings.csv?raw=true) and import it with **Get data → Text/CSV**.
-2. Select Matrix Plus. Drag **Product** to **Rows** and **Revenue** to **Values**. Leave **Columns** empty.
-3. Set Revenue to **Sum**. Look for **Cascade Pro** with a revenue of **528,400**. [Add the other columns](examples.md#product-ratings) when you're ready.
 
 ## Get help
 

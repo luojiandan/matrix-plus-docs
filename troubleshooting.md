@@ -15,7 +15,7 @@
 
 ## Controls and layout
 
-- **No filter button.** Ask the report author to check **Layout → Enable header filters**. Totals and columns without an unambiguous filter target have no button. When a single measure name is hidden, look for `#` beside the member filter.
+- **No filter button.** Ask the report author to check **Layout → Enable header filters**. Totals and columns without an unambiguous filter target have no button. Look for a down arrow or an active funnel. If the same heading supports both types of filter, select **Members** or **Values** inside its menu.
 - **Only arrows in the footer.** The author chose **Compact**. In edit mode, switch to **Regular**, choose the size in the footer, switch back and save. [Pager details](reading.md#change-pages)
 - **A column will not resize.** Select **Layout → Column sizing → Auto**. Drag the right edge of the lowest heading. [Reset widths](GUIDE.md#resize-columns)
 - **No header level dividers.** They appear only with two or more header rows. For a single row, use **Header bottom border**.

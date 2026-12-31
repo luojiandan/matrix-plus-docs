@@ -4,6 +4,8 @@
 
 Each example uses fictional data. Start on a blank report in Power BI Desktop. Choose **Get data → Text/CSV**, select the file and check the preview. Use a comma delimiter and a period as the decimal separator. Keep the first row as headers. Each download is also available in the file list on GitHub.
 
+Ready for a larger model? [Follow a three-level store analysis](operations.md) with a worked example of regional subtotals, sales variance and margin.
+
 | Example | Files to download | New measures required |
 |---|---|---|
 | [Product ratings](#product-ratings) | [Ratings.csv](samples/Ratings.csv?raw=true) | None |
@@ -39,6 +41,8 @@ Put **Account manager** in **Rows**. Add **ARR**, **Adoption** and **Renewal pro
 
 Under **Adoption**, enable **Icon sets → Status**. Choose **Percent** for the threshold units, **75** for the upper threshold and **50** for the lower threshold. Keep **Greater than or equal to** for both comparisons.
 
+![Adoption status for the renewal portfolio, including Miguel Reyes at the 75% threshold](images/renewals.png)
+
 **Check your result.** Miguel Reyes meets the upper threshold exactly at 75.0%. Avery Brooks is in the middle band at 61.8%. Switch the upper comparison to **Greater than** and Miguel moves to the middle band.
 
 ## Use the DAX files
@@ -53,6 +57,8 @@ For the next three examples, keep the imported table names shown below. Open the
 2. Add **Region** then **Province** to **Rows**, **Year** to **Columns**, and **Order amount** and **YoY %** to **Values**. Use the Year field without summarizing it. To match the region order, sort Region by Region order in the model.
 3. Choose **Layout → Row layout → Flat**. Enable **Merge adjacent row labels** and **Enable header filters**. In **Column headers → Dividers**, turn on **Column group dividers**. For the six-row example, hide subtotals and grand totals.
 
+![Order amount and year-over-year growth by region and province in 2014 and 2015](images/orders.png)
+
 **Check your result.** Heilongjiang has order amounts of 12,000 and 9,000. [Filter the table to show only provinces where growth turned negative](reading.md#compare-two-years).
 
 ## Quarterly statement
@@ -63,6 +69,8 @@ For the next three examples, keep the imported table names shown below. Open the
 2. Put **Section** and **Line item** in **Rows**, **Quarter** in **Columns**, and **Actual**, **Prior year**, **Plan** and **vs. plan %** in **Values**. Sort Section by Section order and Line item by Line order.
 3. Choose **Outline** with **Expand and collapse** off. Place row subtotals at the bottom. Use **Accounting** for amounts and **Percentage** for the variance.
 
+![Quarterly statement with revenue and expense subtotals, actuals, plan and percentage variance](images/statement.png)
+
 **Check your result.** In Q2 2026, Subscriptions shows 4,000 actual against 3,800 planned, or 5.3% above plan. Expenses are already signed in the file.
 
 ## Sales and targets
@@ -72,6 +80,8 @@ For the next three examples, keep the imported table names shown below. Open the
 1. Load **Sales** and **Period**. Relate `Period[PeriodKey]` on the one side to `Sales[PeriodKey]` on the many side. [Create the measures](#use-the-dax-files) from Measures.dax.
 2. Add **Region**, **Brand** and **Spec** from Sales to **Rows**. Add **Year** then **Month** from Period to **Columns**. Use **Actual**, **Target**, **Customers** and **Completion** for **Values**.
 3. Set **Completion** to **Percentage** with two decimal places. To group related measures under a header, give **Actual** and **Target** the same **Measure group** in **Fields and measure groups**.
+
+![December and January results with actual sales, targets, completion and a distinct customer count](images/sales.png)
 
 **Check your result.** Across both periods, Actual is **200**, Target is **300**, Completion is **66.67%** and Customers is **3**. Customer C01 occurs in both periods. The grand total counts that customer once. Completion divides the totals, so adding the displayed percentages would give the wrong result.
 

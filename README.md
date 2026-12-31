@@ -8,7 +8,7 @@ Use Matrix Plus to compare values, spot exceptions and explore groups of rows. I
 
 [Recreate this table with Ratings.csv](examples.md#product-ratings) · [Learn about the preview strip](troubleshooting.md#premium-preview)
 
-The screenshots show Matrix Plus running in a local test host with the [sample data](examples.md). Your Power BI theme and report settings may change how the table looks.
+The screenshots show Matrix Plus running in a local test host with fictional data. Your Power BI theme and report settings may change how the table looks.
 
 ## Find a setting
 
@@ -29,6 +29,12 @@ Select Matrix Plus and open **Format visual → Visual**. Follow the cards in or
 1. With Matrix Plus available in Power BI Desktop, [download Ratings.csv](samples/Ratings.csv?raw=true) and import it with **Get data → Text/CSV**.
 2. Select Matrix Plus. Drag **Product** to **Rows** and **Revenue** to **Values**. Leave **Columns** empty.
 3. Set Revenue to **Sum**. Look for **Cascade Pro** with a revenue of **528,400**. [Add the other columns](examples.md#product-ratings) when you're ready.
+
+## Work with multiple levels
+
+[Follow a store analysis](operations.md) from Region to State to Store. Read across Year, Quarter and Channel, then compare sales with margin in a second matrix.
+
+![Two years of online and retail variances with separate subtotals for Illinois, Ohio and the Midwest](images/hierarchy.png)
 
 ## Where to start
 

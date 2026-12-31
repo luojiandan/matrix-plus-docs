@@ -41,6 +41,10 @@ The first match wins. Exactly 90% gets green because Matrix Plus compares the or
 
 Choose a **Compare with zero** preset for a numeric measure. For growth, try **Positive green, negative red · with symbols**. For costs, choose the opposite colors. Symbols give readers a second cue. For plain text next to a chart, choose **Off** and check any saved numeric color rules.
 
+![The same growth values shown without formatting, with color only and with color and triangles](images/compare.png)
+
+Follow **Aspen Lite** across all three columns. Its growth stays at −1.3%. The last column makes the decline visible even without color.
+
 ## Icon sets
 
 Use one icon per value to show whether a target was met. On a numeric measure, turn on **Icon sets**.
@@ -57,6 +61,8 @@ Use one icon per value to show whether a target was met. On a numeric measure, t
 | **Apply to totals** | Turn on to evaluate row and column subtotals and grand totals with the same thresholds. |
 
 With the example settings, **75%** gets a check, **50%** gets an exclamation mark and **49.9%** gets a cross. The upper comparison runs first. Switch it to **Greater than** and 75% moves to the middle band. Keep the lower threshold at or below the upper one. Zero is evaluated normally and blanks have no icon.
+
+![Status icons show a green check at 75.0% adoption, an amber exclamation mark at 61.8% and a red cross at 43.2%](images/renewals.png)
 
 [Try this with renewal data](examples.md#renewal-status)
 
@@ -107,6 +113,10 @@ Choose **Chart colors** and enable **Gradient dots** to vary the shade. With **S
 
 Zeros and blanks have no dot. For a similar effect on a numeric row or column label, use [Bubble](#gradients-and-bubbles).
 
+![The same growth rates with fixed dots on the left, scaled dots on the right and scaled bubbles on the left](images/dots.png)
+
+The first column keeps every dot the same size. The second varies dot size with the magnitude of the change. For the last column, switch to [Gradient background](#gradients-and-bubbles) and choose **Bubble**.
+
 ### Star ratings
 
 1. Set **Maximum rating** to the raw score that earns every star. Use 5 for a score out of five, 100 for a score out of 100 and 1 for a percentage stored as a fraction.
@@ -149,6 +159,10 @@ Open a field in **Rows** or **Columns**. For numeric labels, turn off **Gradient
 **Color two sets of labels.** Open a row or column field such as State. Set **Member highlighting** to **Equals**, enter `California,Oregon` for **Member value to compare**, choose **Background** under **Apply color to**, then pick a pale blue swatch. For **Member rule 2**, choose **Equals**, enter `Texas,Florida` and choose a different swatch. To apply one color to several names, list them in the same rule. The rule colors the field's labels.
 
 Use **Number of member rules** to choose one to five rules. Reducing the count pauses the extra rules. For numeric fields, [Color rule 1](#color-rules) follows member settings.
+
+**Try two fields together.** In the [ratings example](examples.md#product-ratings), set Product to **Equals** and enter `Cascade Pro,Marina Plus`. Pick a pale blue background. For Gross margin, use [color rules](#color-rules) with Percent units. In order, set green for at least 35, amber for at least 30 and red for below 30.
+
+![Two product names highlighted in blue. Marina Plus has a green 36.5% margin, Juniper One an amber 31.9% and Harbor Mini a red 29.8%.](images/rules.png)
 
 ### Match several names
 

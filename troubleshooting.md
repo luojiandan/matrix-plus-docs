@@ -13,6 +13,10 @@
 | A grand total differs from the sum of the rows | Check the measure in the same filter context. Percentages and distinct counts can have different totals. [See an example](examples.md#sales-and-targets). |
 | A zero appears where I expected a dash | **Table body → Show blanks as** replaces missing values only. Check whether your measure returns zero. |
 
+**Only one row left?** Look above the column names. In this example, **Clear header filters (2)** shows that two filters are active. Select it to restore the other provinces.
+
+![Heilongjiang is the only row that matches the two active year-over-year filters](images/filtered.png)
+
 ## Controls and layout
 
 - **No filter button.** Ask the report author to check **Layout → Enable header filters**. Totals and columns without an unambiguous filter target have no button. Look for a down arrow or an active funnel. If the same heading supports both types of filter, select **Members** or **Values** inside its menu.

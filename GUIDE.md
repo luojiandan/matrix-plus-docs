@@ -10,6 +10,8 @@
 2. Select the Matrix Plus icon. The welcome example uses built-in data and adds no records to your model. Adding the first field replaces it. Remove all fields to return to the welcome screen.
 3. Start with [Ratings.csv](samples/Ratings.csv?raw=true) or use your own fields. Add a label to **Rows** and a number to **Values**. Check the aggregation before applying any formatting.
 
+![The welcome screen shows sample data, field instructions, the user guide and the issue reporting link](images/welcome.png)
+
 | Field well | What goes here | Example |
 |---|---|---|
 | Rows | Labels in outer-to-inner order | Region, then Province |
@@ -114,6 +116,10 @@ By default, turning on column group dividers draws a 2 px solid line for the out
 
 To match this view, use a **Solid** divider for Year, **Dashed** for header levels and **Solid** for the bottom border. The dashed line stops before Region and Province because their headings span both levels.
 
+**Three column fields.** Give Year a solid divider, Quarter a dashed divider and Channel no divider. At the start of 2025, the Year divider takes priority. [Build this view](operations.md#build-the-store-view).
+
+![A solid divider separates the years while dashed lines separate quarters. The two channels within each quarter stay together.](images/hierarchy.png)
+
 ### Choose fonts, labels and blank values
 
 Set the default appearance of detail cells in **Table body**. Give summaries their own styles in **Totals style**, then use **Subtotals** to choose the levels and shared captions.
@@ -145,6 +151,10 @@ For a row-specific caption, enter **Subtotal row label** under **Subtotal** or *
 For example, set **Grand total label** to `Total` and **Grand total row label** to `All regions`. The last row reads **All regions** and the total column reads **Total**. The calculation stays the same.
 
 If a value filter is active, clear it to restore row totals. [Check a percentage total](examples.md#sales-and-targets)
+
+In this [store comparison](operations.md#compare-sales-and-margin), each subtotal follows two states. The grand total uses all eight states. The model calculates the margin for each group from its total profit and revenue.
+
+![State sales and margins with four regional subtotals and a grand total](images/performance.png)
 
 ## Fields and measure groups
 
